@@ -1,0 +1,36 @@
+{
+  "name": "@rog0x/mcp-npm-tools",
+  "version": "1.0.0",
+  "description": "MCP server providing npm/Node.js package management tools for AI agents",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-npm-tools": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": [
+    "mcp",
+    "claude",
+    "ai",
+    "npm",
+    "package-management",
+    "dependency-audit",
+    "bundle-size"
+  ],
+  "author": "rog0x",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rog0x/mcp-npm-tools"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  }
+}
