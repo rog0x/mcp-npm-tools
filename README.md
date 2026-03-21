@@ -1,3 +1,5 @@
+[![MCP Server](https://glama.ai/mcp/servers/rog0x/mcp-npm-tools/badges/score.svg)](https://glama.ai/mcp/servers/rog0x/mcp-npm-tools)
+
 # mcp-npm-tools
 
 MCP server providing npm and Node.js package management tools for AI agents.
